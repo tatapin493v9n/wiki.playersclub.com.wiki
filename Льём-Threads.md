@@ -3,14 +3,61 @@
 
 Собрали для  вас лаконичный и ёмкий материал по проливу социальной сети Threads, который можно тестировать уже прямо сейчас:
 
-{% content-ref url="lyom-threads/1-podgotovka" %}
-[1-podgotovka](https://wiki.gambler-partners.is/dlya-tsov/gotovyi-telegram-bot-dlya-sozdaniya-svoei-komandy/lyom-threads/1-podgotovka)
-{% endcontent-ref %}
+# \[1] Подготовка
 
-{% content-ref url="lyom-threads/2-prolivaem-threads-na-million" %}
-[2-prolivaem-threads-na-million](https://wiki.gambler-partners.is/dlya-tsov/gotovyi-telegram-bot-dlya-sozdaniya-svoei-komandy/lyom-threads/2-prolivaem-threads-na-million)
-{% endcontent-ref %}
+Threads - относительно недавно запущенный аналог X (твиттера), со <mark style="color:green;">**слабой модерацией**</mark> и свежим комьюнити. Проливать данный способ достаточно просто, а конверсия в реги вас определенно порадует. Для пролива необходим VPN.
 
-{% content-ref url="lyom-threads/3-nebolshie-sovety" %}
-[3-nebolshie-sovety](https://wiki.gambler-partners.is/dlya-tsov/gotovyi-telegram-bot-dlya-sozdaniya-svoei-komandy/lyom-threads/3-nebolshie-sovety)
-{% endcontent-ref %}
+## Аккаунты <a href="#akkaunty" id="akkaunty"></a>
+
+<mark style="color:green;">**Самый важный**</mark> аспект пролива! Для пролива нам подойдут аккаунты только с отлёгой. Технически у вас получится лить и с новорегов, созданых минуту назад, но по всей видимости такие аккаунты попадают в "теневой бан", так как рег с них попросту нет вообще.
+
+Для примера возьмем аккаунт на скриншоте ниже:
+
+<figure><img src="https://3851219214-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fb074YBCzAXHt5mkto8Rr%2Fuploads%2FHGJGVc6PpJeCrTdON7kQ%2Fimage.png?alt=media&#x26;token=a9cc5d5c-01f6-4a69-96bd-9a2f1895cde9" alt=""><figcaption></figcaption></figure>
+
+В данном аккаунте идеально всё: <mark style="color:green;">**большая отлёга, регистрация на нужное нам гео (USA), авторег.**</mark>
+
+## Вход в аккаунты <a href="#vkhod-v-akkaunty" id="vkhod-v-akkaunty"></a>
+
+Что бы войти в аккаунт Threads, сначала вам нужно зайти по полученным данным в Instagram. После входа в инст, смело входим в тредсы и половина дела уже сделана.
+
+На ваше усмотрение можно добавить <mark style="color:green;">**минимальное оформление**</mark> аккаунту, поставить аватарку, написать что-нибудь в био. Тут нужно тестировать, реги идут и без этого пункта. Пробуйте делать по своему! Пример минимального оформления под <mark style="color:orange;">**пролив с Drake.**</mark>
+
+<figure><img src="https://3851219214-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fb074YBCzAXHt5mkto8Rr%2Fuploads%2F9VvKi67uIj0j7NdqqQ5j%2Fimage.png?alt=media&#x26;token=24ab3d7d-89ec-4499-9e5f-050a8fe660cf" alt="" width="480"><figcaption><p>Добавлена лишь аватарка, этого хватит</p></figcaption></figure>
+
+Таким образом вам нужно <mark style="color:green;">**приготовить от 1 до 10 аккаунтов**</mark> на одном устройстве. Больше нельзя, инста не даст. <mark style="color:red;">**Важно**</mark>: после захода в аккаунт нужно дать отлежаться ему 1ч.
+
+# \[2] Проливаем Threads на миллион
+
+В тредсах можно оставлять собственные посты (но это пока не приносит регистраций, либо слишком мало протестировано), либо <mark style="color:green;">**оставлять комментарии к чужим постам**</mark> (рабочий метод).
+
+Для начала вам нужно определиться с креативом для пролива. Рекомендуем использовать личность, которая известна для гемблинг аудитории по всему миру. Хорошим примером будет Drake. Достаточно найти в гугле любой известный англоязычный сайт новостей, где есть статья с выбранным персонажем, и отредактировать текст на странице через код элемента. Ниже вы можете увидеть примеры достаточно простого, банального, но рабочего по сей день способа/креатива:
+
+<figure><img src="https://3851219214-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fb074YBCzAXHt5mkto8Rr%2Fuploads%2FWmrk2tZwEPB7vYfA1OkS%2Fimage.png?alt=media&#x26;token=908a8ec5-a960-4233-b75c-aeb9b4361a5d" alt="" width="375"><figcaption></figcaption></figure>
+
+<figure><img src="https://3851219214-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fb074YBCzAXHt5mkto8Rr%2Fuploads%2FO9snW2yejTefG0WzNgAO%2Fimage.png?alt=media&#x26;token=eb9d95d9-990f-4ab8-b726-49146cbe7c11" alt="" width="375"><figcaption></figcaption></figure>
+
+Не удивляйтесь, качество картинки сделано специально таким. После подготовки <mark style="color:green;">**крео обязательно сфотографируйте его на камеру телефона**</mark>, так больше доверия от наших мохнатых друзей.
+
+Для еще большего доверия, рекомендуем вторым скриншотом добавлять фейк поступление средств, например на trust wallet. Ботов отрисовщиков фейк чеков много, достаточно забить такой запрос в гугле.
+
+## Проливаем <a href="#prolivaem" id="prolivaem"></a>
+
+Заходим в Threads, попадаем в ленту постов. Выбираем любые посты, опубликованые недавно (до 12ч), у которых много лайков но мало комментариев. Отличный пример такого поста:
+
+<figure><img src="https://3851219214-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fb074YBCzAXHt5mkto8Rr%2Fuploads%2F0PT3qPPPuuApgNBHHpCz%2Fimage.png?alt=media&#x26;token=b10319fc-e152-4b95-8aa1-542d8c5c4139" alt="" width="480"><figcaption></figcaption></figure>
+
+Заходим в комментарии и оставляем наш коммент, выбираем первой картинку с крео, второй картинку с фейк получением средств на наш кошелек. <mark style="color:green;">**Добавляем любую подпись**</mark>, можно как на тему пролива, так и нет, и публикуем. Пример:
+
+<figure><img src="https://3851219214-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fb074YBCzAXHt5mkto8Rr%2Fuploads%2FUQmjvSmbCAqQlGgOjHa8%2Fimage.png?alt=media&#x26;token=1d97c555-70b1-4970-ab74-9ff84caf3574" alt="" width="480"><figcaption></figcaption></figure>
+
+Повторяем эти действия 10 раз на каждый аккаунт и <mark style="color:green;">**оставляем аккаунты отдыхать 3 часа!**</mark> <mark style="color:orange;">**Еще раз:**</mark> зашли на акк, оставили 10 комментов под разными постами, перешли на следующий аккаунт, закончили с последним аккаунтом и оставили их отдыхать на 3ч.
+
+# \[3] Небольшие советы
+
+1. Если вы видите хороший подходящий пост, но у его автора есть синяя галочка - такой пост лучше пропустить. Вероятность поймать репорт на таких постах гораздо выше
+2. Используйте <mark style="color:green;">**разные креативы**</mark> на разных аккаунтах, либо вы достаточно быстро начнете получать уведомления о том, что ваш комментарий удалён за спам
+3. Иногда вам будут ставить лайки, подписываться и даже комментировать ваш коммент. Подписывайтесь в ответ, <mark style="color:green;">**разумно отвечайте**</mark> на нормальные комментарии. Иногда мамонт может на это повестись!
+4. Регистрации обычно приходят спустя 2-4ч после пролива. При данном способе вы должны <mark style="color:green;">**выработать дисциплину**</mark> и стараться заливать комментарии каждые 3ч, пока вы можете это делать в течение всего дня
+
+Советы будут дополняться, денежных вам проливов!
